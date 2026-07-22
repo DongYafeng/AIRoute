@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
-import AIRouteLogo from "@/shared/components/AIRouteLogo";
+import AIRouteLogo from "@/shared/components/airouteLogo";
 
 export default function Footer() {
   const t = useTranslations("landing");

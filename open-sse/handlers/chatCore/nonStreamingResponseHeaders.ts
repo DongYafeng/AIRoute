@@ -9,7 +9,7 @@
  * inline block, including `latencyMs: now - startTime`.
  */
 import { AIRoute_RESPONSE_HEADERS } from "@/shared/constants/headers";
-import { attachAIRouteMetaHeaders as defaultAttachMeta } from "@/domain/AIRouteResponseMeta";
+import { attachAIRouteMetaHeaders as defaultAttachMeta } from "@/domain/airouteResponseMeta";
 
 export function buildNonStreamingResponseHeaders(
   args: {

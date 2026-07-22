@@ -1,7 +1,7 @@
 import { errorResponse } from "@AIRoute/open-sse/utils/error.ts";
 import { HTTP_STATUS } from "@AIRoute/open-sse/config/constants.ts";
 
-import { attachAIRouteMetaHeaders } from "@/domain/AIRouteResponseMeta";
+import { attachAIRouteMetaHeaders } from "@/domain/airouteResponseMeta";
 import { calculateModalCost } from "@/lib/usage/costCalculator";
 import { generateRequestId } from "@/shared/utils/requestId";
 import { toJsonErrorPayload } from "@/shared/utils/upstreamError";

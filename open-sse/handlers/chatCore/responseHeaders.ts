@@ -1,7 +1,7 @@
 import {
   attachAIRouteMetaHeaders,
   buildAIRouteResponseMetaHeaders,
-} from "@/domain/AIRouteResponseMeta";
+} from "@/domain/airouteResponseMeta";
 import { AIRoute_RESPONSE_HEADERS } from "@/shared/constants/headers";
 
 const STREAMING_RESPONSE_HEADER_DENYLIST = new Set([

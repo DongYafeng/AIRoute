@@ -16,7 +16,7 @@ import {
   isAllRateLimitedCredentials,
   rateLimitedProviderResponse,
 } from "@/app/api/v1/_shared/rateLimit";
-import { attachAIRouteMetaToResponse } from "@/domain/AIRouteResponseMeta";
+import { attachAIRouteMetaToResponse } from "@/domain/airouteResponseMeta";
 import { generateRequestId } from "@/shared/utils/requestId";
 
 /**

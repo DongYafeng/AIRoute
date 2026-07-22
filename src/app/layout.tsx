@@ -74,6 +74,7 @@ export default async function RootLayout({ children }) {
             blocked by CSP — preventing XSS from injected scripts. */}
         <script
           nonce={nonce}
+          suppressHydrationWarning
           dangerouslySetInnerHTML={{
             __html: `
               if (typeof window !== 'undefined') {

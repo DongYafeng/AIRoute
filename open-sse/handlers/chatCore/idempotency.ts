@@ -1,6 +1,6 @@
 import { getIdempotencyKey, checkIdempotency } from "@/lib/idempotencyLayer";
 import { calculateCost } from "@/lib/usage/costCalculator";
-import { attachAIRouteMetaHeaders } from "@/domain/AIRouteResponseMeta";
+import { attachAIRouteMetaHeaders } from "@/domain/airouteResponseMeta";
 
 /**
  * Resolve the request's idempotency key once and check the idempotency store. Returns the

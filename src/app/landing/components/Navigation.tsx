@@ -3,7 +3,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useTranslations } from "next-intl";
-import AIRouteLogo from "@/shared/components/AIRouteLogo";
+import AIRouteLogo from "@/shared/components/airouteLogo";
 
 export default function Navigation() {
   const t = useTranslations("landing");

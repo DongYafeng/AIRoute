@@ -7,7 +7,7 @@ import { CORS_HEADERS } from "../utils/cors.ts";
 
 import { getOcrProvider, parseOcrModel } from "../config/ocrRegistry.ts";
 import { errorResponse } from "../utils/error.ts";
-import { attachAIRouteMetaHeaders } from "@/domain/AIRouteResponseMeta";
+import { attachAIRouteMetaHeaders } from "@/domain/airouteResponseMeta";
 import { generateRequestId } from "@/shared/utils/requestId";
 
 /**

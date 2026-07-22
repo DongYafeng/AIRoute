@@ -6,7 +6,7 @@ import {
 import { calculateCost } from "@/lib/usage/costCalculator";
 import { trackPendingRequest } from "@/lib/usageDb";
 import { synthesizeOpenAiSseFromJson } from "../../utils/jsonToSse.ts";
-import { attachAIRouteMetaHeaders } from "@/domain/AIRouteResponseMeta";
+import { attachAIRouteMetaHeaders } from "@/domain/airouteResponseMeta";
 import { extractUsageFromResponse } from "../usageExtractor.ts";
 import { AIRoute_RESPONSE_HEADERS } from "@/shared/constants/headers";
 

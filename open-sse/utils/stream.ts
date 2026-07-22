@@ -21,7 +21,7 @@ import {
   unwrapGeminiChunk,
 } from "./streamHelpers.ts";
 import { calculateCost } from "@/lib/usage/costCalculator";
-import { buildAIRouteSseMetadataComment } from "@/domain/AIRouteResponseMeta";
+import { buildAIRouteSseMetadataComment } from "@/domain/airouteResponseMeta";
 import {
   createStructuredSSECollector,
   buildStreamSummaryFromEvents,
